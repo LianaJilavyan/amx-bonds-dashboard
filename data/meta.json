@@ -118,7 +118,7 @@
   "2026-12-09"
  ],
  "bondCount": 232,
- "lastRunStatus": "ok",
- "lastError": null,
- "lastRunAt": "2026-12-09T03:06:48.170Z"
+ "lastRunStatus": "error",
+ "lastError": "normalization produced 0 usable bonds — the guessed field names in lib/normalize.ts probably do not match the real payload. Run the inspection command and paste the output into the chat.",
+ "lastRunAt": "2026-12-10T07:15:32.355Z"
 }
