@@ -1,5 +1,5 @@
 {
- "latestDate": "2026-12-09",
+ "latestDate": "2026-12-11",
  "dates": [
   "2026-08-11",
   "2026-08-12",
@@ -115,10 +115,11 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-11"
  ],
- "bondCount": 232,
- "lastRunStatus": "error",
- "lastError": "normalization produced 0 usable bonds — the guessed field names in lib/normalize.ts probably do not match the real payload. Run the inspection command and paste the output into the chat.",
- "lastRunAt": "2026-12-10T07:15:32.355Z"
+ "bondCount": 31,
+ "lastRunStatus": "ok",
+ "lastError": null,
+ "lastRunAt": "2026-12-11T08:46:36.062Z"
 }
